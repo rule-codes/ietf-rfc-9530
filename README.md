@@ -8,6 +8,8 @@ Class: standard.
 
 Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
+Only this package's own tests cover it: no public test program and no public test data does.
+
 ## Install
 
 - `.package(url: "https://github.com/rule-codes/ietf-rfc-9530", branch: "main")`
@@ -48,3 +50,7 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 - `IETF.RFC.9530.Integrity` (struct)
 - `IETF.RFC.9530.Preference` (struct)
 - `IETF.RFC.9530.Preferences` (struct)
+
+## Notice
+
+The notices of third-party material are in [NOTICE.md](NOTICE.md).
