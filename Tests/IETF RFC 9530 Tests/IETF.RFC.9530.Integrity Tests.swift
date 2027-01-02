@@ -82,7 +82,7 @@ import Testing
             "sha-256=:d435Qo+nKZ+gLcUHn7GQtQ72hiBVAgqoLsZnZPiTGPk=:",
             "sha-512=:db7fdBbgZMgX1Wb2MjA8zZj+rSNgfmDCEEXM8qLWfpfoNY0sCpHAzZbj09X1/7HAb7Od5Qfto4QpuBsFbUO3dQ==:",
         ].map { try IETF.RFC.`9110`.Field.Value($0) }
-        let bytes = Self.brotli.map(Byte.init(bitPattern:))
+        let bytes = [Byte](bitPatterns: Self.brotli)
         let integrity = try IETF.RFC.`9530`.Integrity(lines)
         try integrity.verify(bytes)
         #expect(integrity.algorithms == [.sha256, .sha512])
